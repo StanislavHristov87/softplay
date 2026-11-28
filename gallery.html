@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Галерия - Soft Play Solutions</title>
-    <meta name="description" content="Разгледайте нашите реализирани проекти в над 11 държави по света. Модерни и функционални детски съоръжения за търговски центрове, хотели, училища и обществени пространства.">
+    <meta name="description" content="Разгледайте нашите реализирани проекти в над 21 държави по света. Модерни и функционални детски съоръжения за търговски центрове, хотели, училища и обществени пространства.">
     <meta name="keywords" content="детски площадки проекти, галерия детски площадки, реализирани проекти, детски зони, трамплинни паркове, България, София, Европа, Франция, Италия, Белгия, Холандия, Германия, Испания, детски площадки цяла България, playground projects, playground gallery, completed projects, indoor playground">
     <meta name="robots" content="index, follow">
     <meta name="geo.region" content="BG">
@@ -15,7 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.spsbul.com/gallery.html">
     <meta property="og:title" content="Галерия Проекти - Soft Play Solutions">
-    <meta property="og:description" content="Разгледайте нашите реализирани проекти в над 11 държави по света. Основателят е работил по проекти в Европа, Азия и Африка.">
+    <meta property="og:description" content="Разгледайте нашите реализирани проекти в над 21 държави по света. Основателят е работил по проекти в Европа, Азия и Африка.">
     <meta property="og:image" content="https://www.spsbul.com/pictures/Hero Gallery.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.spsbul.com/gallery.html">
     <meta name="twitter:title" content="Галерия Проекти - Soft Play Solutions">
-    <meta name="twitter:description" content="Разгледайте нашите реализирани проекти в над 11 държави по света.">
+    <meta name="twitter:description" content="Разгледайте нашите реализирани проекти в над 21 държави по света.">
     <meta name="twitter:image" content="https://www.spsbul.com/pictures/Hero Gallery.png">
     
     <!-- Alternate Languages -->
@@ -58,12 +58,18 @@
         <nav class="container mx-auto px-4 lg:px-8">
             <div class="flex items-center justify-between h-20">
                 <!-- Logo -->
-                <a href="index.html" class="text-lg md:text-2xl font-heading text-black">
-                    SOFT PLAY SOLUTIONS
+                <a href="index.html" class="brand-lockup" aria-label="Soft Play Solutions">
+                    <span class="brand-mark">
+                        <img src="icons/LOGO-SPS.jpg" alt="">
+                    </span>
+                    <span class="brand-name">
+                        <span>SOFT PLAY</span>
+                        <span>SOLUTIONS</span>
+                    </span>
                 </a>
                 
                 <!-- Desktop Navigation -->
-                <div class="hidden lg:flex items-center space-x-10">
+                <div class="site-nav hidden lg:flex items-center">
                     <a href="index.html#home" class="text-black hover:text-gray-600 transition relative" data-translate="nav.home">НАЧАЛО</a>
                     <a href="services.html" class="text-black hover:text-gray-600 transition relative" data-translate="nav.services">УСЛУГИ</a>
                     <a href="gallery.html" class="text-black hover:text-gray-600 transition relative" data-translate="nav.gallery">ГАЛЕРИЯ</a>
@@ -93,42 +99,41 @@
                     </a>
                 </div>
                 
-                <!-- Mobile Controls (Theme + Language) -->
-                <div class="flex items-center space-x-3 lg:hidden">
-                    <!-- Dark Mode Toggle Mobile -->
-                    <button id="dark-mode-toggle-mobile" class="dark-mode-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
-                        <svg class="sun-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
-                        </svg>
-                        <svg class="moon-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
-                        </svg>
-                    </button>
-                    <!-- Language Switcher Mobile (Dropdown) -->
-                    <div class="relative">
-                        <button id="mobile-lang-toggle" class="flex items-center justify-center w-7 h-7 rounded hover:bg-gray-100 transition" title="Select Language" aria-label="Select Language">
-                            <img id="mobile-current-lang-flag" src="icons/Bulgaria.png" alt="Current language" class="w-5 h-5 object-contain">
+                <div class="mobile-tools flex items-center lg:hidden">
+                    <a href="contact.html" class="btn-primary mobile-contact" data-translate="nav.contact">
+                        СВЪРЖЕТЕ СЕ С НАС
+                    </a>
+                    <div class="mobile-icons">
+                        <button id="dark-mode-toggle-mobile" class="dark-mode-toggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+                            <svg class="sun-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                            <svg class="moon-icon w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                            </svg>
                         </button>
-                        <!-- Dropdown Menu -->
-                        <div id="mobile-lang-dropdown" class="hidden absolute right-0 mt-2 bg-white rounded-lg shadow-lg border border-gray-200 py-1 z-50 min-w-[120px]">
-                            <button onclick="setLanguage('bg'); closeMobileLangDropdown();" class="mobile-lang-option w-full flex items-center space-x-2 px-4 py-2 hover:bg-gray-100 transition text-left" data-lang="bg">
-                                <img src="icons/Bulgaria.png" alt="Български" class="w-5 h-5 object-contain">
-                                <span class="text-sm text-gray-700">Български</span>
+                        <div class="relative">
+                            <button id="mobile-lang-toggle" class="flex items-center justify-center w-7 h-7 rounded hover:bg-gray-100 transition" title="Select Language" aria-label="Select Language">
+                                <img id="mobile-current-lang-flag" src="icons/Bulgaria.png" alt="Current language" class="w-5 h-5 object-contain">
                             </button>
-                            <button onclick="setLanguage('en'); closeMobileLangDropdown();" class="mobile-lang-option w-full flex items-center space-x-2 px-4 py-2 hover:bg-gray-100 transition text-left" data-lang="en">
-                                <img src="icons/United Kingdom.png" alt="English" class="w-5 h-5 object-contain">
-                                <span class="text-sm text-gray-700">English</span>
-                            </button>
+                            <div id="mobile-lang-dropdown" class="hidden absolute right-0 mt-2 bg-white rounded-lg shadow-lg border border-gray-200 py-1 z-50 min-w-[120px]">
+                                <button onclick="setLanguage('bg'); closeMobileLangDropdown();" class="mobile-lang-option w-full flex items-center space-x-2 px-4 py-2 hover:bg-gray-100 transition text-left" data-lang="bg">
+                                    <img src="icons/Bulgaria.png" alt="Български" class="w-5 h-5 object-contain">
+                                    <span class="text-sm text-gray-700">Български</span>
+                                </button>
+                                <button onclick="setLanguage('en'); closeMobileLangDropdown();" class="mobile-lang-option w-full flex items-center space-x-2 px-4 py-2 hover:bg-gray-100 transition text-left" data-lang="en">
+                                    <img src="icons/United Kingdom.png" alt="English" class="w-5 h-5 object-contain">
+                                    <span class="text-sm text-gray-700">English</span>
+                                </button>
+                            </div>
                         </div>
                     </div>
+                    <button id="mobile-menu-btn" class="mobile-menu-btn text-black" aria-label="Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
                 </div>
-                
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" class="lg:hidden text-black">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
             </div>
             
             <!-- Mobile Navigation -->
@@ -165,6 +170,10 @@
                     <a href="contact.html" class="btn-primary w-full text-center" data-translate="nav.contact">
                         СВЪРЖЕТЕ СЕ С НАС
                     </a>
+                    <div class="mobile-menu-credits">
+                        <span>© 2026 Soft Play Solutions. All rights reserved.</span>
+                        <span>Designed and Built by <a href="https://www.uxuimate.com" target="_blank" rel="noopener noreferrer" class="menu-credit">UX UI MATE</a></span>
+                    </div>
                 </div>
             </div>
         </nav>
@@ -173,7 +182,7 @@
     <!-- Hero Section -->
     <section class="relative min-h-[60vh] flex items-center justify-center pt-20 pb-20">
         <div class="absolute inset-0 z-0">
-            <img src="pictures/Hero Gallery.png" alt="Галерия проекти - Soft Play Solutions - Реализирани проекти в над 11 държави в Европа, Азия и Африка" class="w-full h-full object-cover">
+            <img src="pictures/Hero Gallery.png" alt="Галерия проекти - Soft Play Solutions - Реализирани проекти в над 21 държави в Европа, Азия и Африка" class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-black bg-opacity-40"></div>
         </div>
         
@@ -189,19 +198,19 @@
             <div class="bg-white bg-opacity-90 rounded-lg p-6 md:p-8 max-w-5xl mx-auto mt-16 statistics-box">
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
                     <div class="text-center">
-                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">70+</div>
+                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">100+</div>
                         <div class="text-sm md:text-base text-gray-700" data-translate="home.statsProjects">ЗАВЪРШЕНИ ПРОЕКТА</div>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">6+</div>
+                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">10+</div>
                         <div class="text-sm md:text-base text-gray-700" data-translate="home.statsYears">ГОДИНИ ОПИТ</div>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">11+</div>
+                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">21+</div>
                         <div class="text-sm md:text-base text-gray-700" data-translate="home.statsCountries">ДЪРЖАВИ, В КОИТО СМЕ РЕАЛИЗИРАЛИ ОБЕКТИ</div>
                     </div>
                     <div class="text-center">
-                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">50+</div>
+                        <div class="text-3xl md:text-4xl font-heading text-black mb-2">70+</div>
                         <div class="text-sm md:text-base text-gray-700" data-translate="home.statsClients">ДОВОЛНИ КЛИЕНТИ</div>
                     </div>
                 </div>
@@ -215,7 +224,7 @@
             <div class="max-w-8xl mx-auto space-y-6">
                 <div id="gallery-text-container">
                     <p class="text-lg md:text-xl text-gray-700 text-center" data-translate="gallery.introText1">
-                        С опита на основателя ни, който надхвърля шест години в индустрията, създаваме модерни и функционални детски съоръжения за търговски центрове, хотели, училища и обществени пространства в цяла Европа, Азия и Африка. Нашият професионализъм и внимание към детайла ни позволяват да реализираме проекти, които вдъхновяват и забавляват децата, докато осигуряват спокойствие на родителите.
+                        С опита на основателя ни, който надхвърля 10 години в индустрията, създаваме модерни и функционални детски съоръжения за търговски центрове, хотели, училища и обществени пространства в цяла Европа, Азия и Африка. Нашият професионализъм и внимание към детайла ни позволяват да реализираме проекти, които вдъхновяват и забавляват децата, докато осигуряват спокойствие на родителите.
                     </p>
                     <div id="gallery-text-more" class="hidden md:block">
                         <p class="text-lg md:text-xl text-gray-700 text-center" data-translate="gallery.introText2">
@@ -239,6 +248,20 @@
     <section class="space-section bg-white">
         <div class="container mx-auto px-4 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover cursor-pointer gallery-item flex flex-col stagger-item" data-folder="Burgas Plaza Mall - Capella Play" data-caption="Capella Play, Bourgas Plaza Mall">
+                    <img src="pictures/Бургаз плаза мол - Capella play/Бургаз плаза мол - Capella play/_storage_emulated_0_Pictures_WhatsApp_IMG-20260929-WA0002.jpg" alt="Capella Play, Bourgas Plaza Mall - Soft Play Solutions" class="w-full h-64 object-cover">
+                    <div class="flex-1 flex items-center justify-center p-4 text-center min-h-[64px]">
+                        <p>Capella Play, Bourgas Plaza Mall</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover cursor-pointer gallery-item flex flex-col stagger-item" data-folder="Progress" data-caption="Progress, Sofia">
+                    <img src="pictures/Детски кът - Progress/Детски кът - Progress/progressssss.jpg" alt="Progress, Sofia - Soft Play Solutions" class="w-full h-64 object-cover">
+                    <div class="flex-1 flex items-center justify-center p-4 text-center min-h-[64px]">
+                        <p>Progress, Sofia</p>
+                    </div>
+                </div>
+
                 <!-- Gallery Item 1 -->
                 <div class="bg-white rounded-lg overflow-hidden shadow-md card-hover cursor-pointer gallery-item flex flex-col stagger-item" data-folder="Doha, Qatar" data-caption="Doha, Qatar">
                     <img src="pictures/Doha, Qatar/1.jpg" alt="Детска площадка проект в Doha, Qatar - Soft Play Solutions - Безопасни детски съоръжения" class="w-full h-64 object-cover">
@@ -396,13 +419,40 @@
     <!-- Footer -->
     <footer class="bg-white text-black py-8 border-t border-gray-200">
         <div class="container mx-auto px-4 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
-                <!-- Left side: Copyright and Privacy Policy -->
-                <div class="flex flex-col md:flex-row items-center gap-3 text-sm text-gray-700">
-                    <span>© 2025 Soft Play Solutions. All rights reserved.</span>
-                    <span class="hidden md:inline">|</span>
-                    <a href="privacy-policy.html" class="text-black hover:text-gray-600 transition underline" data-translate="footer.privacyPolicy">Политика за поверителност</a>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex flex-col sm:flex-row items-center gap-4">
+                    <a href="index.html" class="brand-lockup" aria-label="Soft Play Solutions">
+                        <span class="brand-mark">
+                            <img src="icons/LOGO-SPS.jpg" alt="">
+                        </span>
+                        <span class="brand-name">
+                            <span>SOFT PLAY</span>
+                            <span>SOLUTIONS</span>
+                        </span>
+                    </a>
+                    <span class="footer-rule hidden sm:block w-px h-10 bg-gray-200"></span>
+                    <div class="flex flex-col items-center sm:items-start gap-1 text-sm text-gray-700">
+                        <span>© 2026 Soft Play Solutions. All rights reserved.</span>
+                        <a href="privacy-policy.html" class="text-black hover:text-gray-600 transition underline" data-translate="footer.privacyPolicy">Политика за поверителност</a>
+                    </div>
                 </div>
+
+                <a href="https://www.instagram.com/soft.play23/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="social-link">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <defs>
+                            <radialGradient id="sps-ig" cx="30%" cy="110%" r="150%">
+                                <stop offset="0%" stop-color="#feda75"/>
+                                <stop offset="25%" stop-color="#fa7e1e"/>
+                                <stop offset="50%" stop-color="#d62976"/>
+                                <stop offset="75%" stop-color="#962fbf"/>
+                                <stop offset="100%" stop-color="#4f5bd5"/>
+                            </radialGradient>
+                        </defs>
+                        <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="url(#sps-ig)" stroke-width="1.8"/>
+                        <circle cx="12" cy="12" r="4.1" fill="none" stroke="url(#sps-ig)" stroke-width="1.8"/>
+                        <circle cx="17.4" cy="6.6" r="1.15" fill="url(#sps-ig)"/>
+                    </svg>
+                </a>
                 
                 <!-- Right side: Designed and Built by -->
                 <div class="flex items-center gap-2 text-sm">
@@ -468,10 +518,28 @@
             };
             
             // Special handling for folders with non-sequential numbers
+            const capellaBase = 'pictures/Бургаз плаза мол - Capella play/Бургаз плаза мол - Capella play/';
+            const progressBase = 'pictures/Детски кът - Progress/Детски кът - Progress/';
             const folderImageLists = {
                 'Emen, Netherlands': [1, 2, 3, 6, 9, 10, 11, 12, 13],
                 'Kiev, Ukraine_': [1, 2, 3, 4, 7],
-                'Rhodes, Greece': [1, 3, 4, 5, 8, 10]
+                'Rhodes, Greece': [1, 3, 4, 5, 8, 10],
+                'Burgas Plaza Mall - Capella Play': [
+                    capellaBase + '_storage_emulated_0_Pictures_WhatsApp_IMG-20260929-WA0002.jpg',
+                    capellaBase + '_storage_emulated_0_Pictures_WhatsApp_IMG-20260929-WA0006.jpg',
+                    capellaBase + 'IMG-20260929-WA0007.jpg',
+                    capellaBase + '_storage_emulated_0_Pictures_WhatsApp_IMG-20260929-WA0001.jpg',
+                    capellaBase + 'IMG-20260929-WA0000.jpg'
+                ],
+                'Progress': [
+                    progressBase + 'progressssss.jpg',
+                    progressBase + 'progreeeessssss.jpg',
+                    progressBase + 'progreesssss.jpg',
+                    progressBase + 'progresss.jpg',
+                    progressBase + 'proogrees.jpg',
+                    progressBase + 'progres1.jpg',
+                    progressBase + 'progreeeesss.jpg'
+                ]
             };
             
             let currentImages = [];
@@ -479,16 +547,18 @@
             let currentCaption = '';
             
             // Generate image paths for a folder
-            function getImagesForFolder(folderName) {
+            function getImagesForFolder(folderName, captionOverride) {
                 const images = [];
-                const caption = folderName.replace('_', '').trim();
+                const caption = captionOverride || folderName.replace('_', '').trim();
                 
                 // Check if folder has a specific image list
                 if (folderImageLists[folderName]) {
-                    folderImageLists[folderName].forEach(num => {
+                    folderImageLists[folderName].forEach((item, index) => {
+                        const src = typeof item === 'string' ? item : `pictures/${folderName}/${item}.jpg`;
+                        const label = typeof item === 'string' ? index + 1 : item;
                         images.push({
-                            src: `pictures/${folderName}/${num}.jpg`,
-                            alt: `Детска площадка проект в ${caption} - Снимка ${num} - Soft Play Solutions - Безопасни детски съоръжения`,
+                            src: src,
+                            alt: `Детска площадка проект в ${caption} - Снимка ${label} - Soft Play Solutions - Безопасни детски съоръжения`,
                             caption: caption
                         });
                     });
@@ -508,8 +578,8 @@
             }
             
             // Open modal with folder images
-            function openModal(folderName) {
-                currentImages = getImagesForFolder(folderName);
+            function openModal(folderName, caption) {
+                currentImages = getImagesForFolder(folderName, caption);
                 currentIndex = 0;
                 currentCaption = currentImages[0].caption;
                 
@@ -555,8 +625,9 @@
             galleryItems.forEach((item) => {
                 item.addEventListener('click', function() {
                     const folderName = this.getAttribute('data-folder');
+                    const caption = this.getAttribute('data-caption');
                     if (folderName) {
-                        openModal(folderName);
+                        openModal(folderName, caption);
                     }
                 });
             });
